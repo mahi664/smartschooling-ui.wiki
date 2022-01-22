@@ -1,1 +1,3 @@
-Welcome to the smartschooling-ui wiki!
+## Index
+
+1. Steps to setup angular project on local system.
